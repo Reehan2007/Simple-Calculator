@@ -1,4 +1,4 @@
-print("Simple Calculator")
+print("Calculator")
 
 def add(a, b):
     return a + b
